@@ -328,6 +328,12 @@ Stated plainly, not hidden:
 
 </details>
 
+### 📸 Official Result
+
+<p align="center">
+  <img src="docs/assets/sih-2026-result.png" alt="SIH 2026 Internal Hackathon Result" width="850">
+</p>
+
 ---
 
 <div align="center">
