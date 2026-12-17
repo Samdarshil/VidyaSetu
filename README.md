@@ -331,7 +331,7 @@ Stated plainly, not hidden:
 ### 📸 Official Result
 
 <p align="center">
-  <img src="docs/docs/WhatsApp Image 2026-12-18 at 2.38.10 AM.jpeg" alt="SIH 2026 Internal Hackathon Result" width="850">
+  <img src="docs/WhatsApp Image 2026-12-18 at 2.38.10 AM.jpeg" alt="SIH 2026 Internal Hackathon Result" width="850">
 </p>
 
 ---
