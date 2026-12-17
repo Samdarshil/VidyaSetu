@@ -330,6 +330,8 @@ Stated plainly, not hidden:
 
 ### 📸 Official Result
 
+As the **Team Lead & Technical Lead** of Team TechForge, I drove the core technical development of our solution, taking primary responsibility for its implementation, architecture, integration, and technical evaluation. Our team secured **17th place among 53 teams** in the college-level SIH 2026 Internal Hackathon and **qualified from the college for the SIH 2026 national round**. We ultimately did not get selected for the national round, but the experience provided a strong opportunity to take the solution from concept to a working prototype and present it under competitive evaluation.
+
 <p align="center">
   <img src="docs/WhatsApp Image 2026-12-18 at 2.38.10 AM.jpeg" alt="SIH 2026 Internal Hackathon Result" width="850">
 </p>
